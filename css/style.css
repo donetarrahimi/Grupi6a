@@ -1,0 +1,127 @@
+/* General styling */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #ffffff;
+    color: #222222;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* Navigation bar */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 4%;
+    border-bottom: 1px solid #dddddd;
+    gap: 20px;
+}
+
+/* Wanderlist logo */
+
+.logo {
+    font-size: 32px;
+    font-weight: bold;
+    letter-spacing: -1px;
+    margin-right: auto;
+}
+
+/* Navigation links */
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    list-style: none;
+    gap: 25px;
+}
+
+.nav-links a {
+    font-size: 16px;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: #777777;
+}
+
+/* Login button */
+
+.login-btn {
+    display: inline-block;
+    background-color: #222222;
+    color: white;
+    padding: 12px 22px;
+    border-radius: 30px;
+    white-space: nowrap;
+    transition: background-color 0.3s;
+}
+
+.login-btn:hover {
+    background-color: #555555;
+}
+
+/* Footer */
+
+footer {
+    text-align: center;
+    border-top: 1px solid #dddddd;
+    padding: 25px;
+    color: #666666;
+    font-size: 14px;
+}
+
+footer a {
+    display: inline-block;
+    margin-top: 10px;
+}
+
+/* Tablet */
+
+@media (max-width: 900px) {
+    .navbar {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .nav-links {
+        gap: 15px;
+    }
+
+    .logo {
+        font-size: 28px;
+    }
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+    .navbar {
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    .logo {
+        margin-right: 0;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .nav-links a {
+        font-size: 14px;
+    }
+}
