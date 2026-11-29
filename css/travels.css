@@ -1,0 +1,30 @@
+.travel-intro{
+    text-align: center;
+    padding: 60px 20px;
+}
+.travel-intro .subtitle{
+    font-size: 13px;
+    letter-spacing: 2px;
+    color: #777777;
+    margin-bottom: 15px;
+}
+.travel-intro h1{
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+.travel-intro .description{
+    font-size: 16px;
+    color: #666666;
+    line-height: 1.6;
+}
+@media (min-width: 901px) {
+    .navbar {
+        position: relative;
+    }
+
+    .navbar .nav-links {
+        position: absolute;
+        left: 50%;
+        transform: translateX(-50%);
+    }
+}
