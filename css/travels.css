@@ -81,3 +81,140 @@
         font-size: 28px;
     }
 }
+.city-details {
+    max-width: 850px;
+    margin: 60px auto;
+    padding: 20px;
+}
+
+.city-details h2 {
+    text-align: center;
+    font-size: 32px;
+}
+
+.city-details > p {
+    text-align: center;
+    font-style: italic;
+    color: #777;
+}
+
+.city-details h3 {
+    margin-top: 40px;
+    margin-bottom: 20px;
+    font-size: 22px;
+}
+
+.place-item {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 15px 0;
+    border-bottom: 1px solid #ddd;
+}
+
+.place-item img {
+    width: 90px;
+    height: 90px;
+    object-fit: cover;
+    border-radius: 12px;
+    flex-shrink: 0;
+}
+
+.place-info h4 {
+    margin: 0 0 6px;
+    font-size: 17px;
+}
+
+.place-info p {
+    margin: 0;
+    color: #777;
+    font-size: 14px;
+}
+.extra-categories {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.extra-categories p {
+    background-color: #eeeae4;
+    color: #444;
+    padding: 10px 25px;
+    border-radius: 25px;
+    font-size: 15px;
+    margin: 0;
+}
+.city-details {
+    margin-bottom: 60px;
+    padding-bottom: 40px;
+    border-bottom: 1px solid #ddd;
+    scroll-margin-top: 30px;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+.place-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.place-item img {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 12px;
+    flex-shrink: 0;
+}
+
+.place-info h4,
+.place-info p {
+    text-align: left;
+}
+
+.extra-categories {
+    justify-content: center;
+    gap: 8px;
+}
+
+.extra-categories p {
+    font-size: 12px;
+    padding: 8px 12px;
+}
+.recommendations-preview {
+    text-align: center;
+    padding: 50px 20px;
+    margin-top: 30px;
+    border-top: 1px solid #ddd;
+}
+
+.recommendations-preview h2 {
+    font-size: 28px;
+    color: #333;
+    margin-bottom: 15px;
+}
+
+.recommendations-preview p {
+    color: #777;
+    margin-bottom: 25px;
+}
+
+.recommendations-btn {
+    display: inline-block;
+    background-color: #333;
+    color: white;
+    padding: 15px 25px;
+    border-radius: 30px;
+    text-decoration: none;
+}
+
+.recommendations-btn:hover {
+    background-color: #555;
+}
+.nav-links a.active {
+    color: #000;
+    font-weight: 600;
+}
+
