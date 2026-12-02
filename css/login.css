@@ -88,12 +88,12 @@
 .submit-btn:hover{
     background-color: #555;
 }
-.signup-test {
+.signup-text {
     text-align: center;
     font-size: 14px;
     margin-top: 15px;
 }
-.signup-test a {
+.signup-text a {
     color: #303030;
     font-weight: 600;
     text-decoration: underline;
@@ -107,4 +107,25 @@
 }
 .login-content > p {
     font-style: italic;
+}
+@media (max-width: 768px) {
+    .login-container {
+        flex-direction: column;
+        gap: 30px;
+        padding: 20px;
+        margin: 20px auto;
+    }
+    .login-image {
+        width: 100%;
+    }
+    .login-image img {
+        height: 300px;
+    }
+    .login-content {
+        width: 100%;
+        max-width: 100%;
+    }
+    .login-content h1 {
+        font-size: 28px;
+    }
 }
