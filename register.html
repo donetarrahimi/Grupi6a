@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register | Wanderlist</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/register.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <a href="index.html" class="logo">wanderlist.</a>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="travels.html">Travels</a></li>
+                <li><a href="recommendations.html">Recommendations</a></li>
+                <li><a href="planner.html">Planner</a></li>
+            </ul>
+
+            <a href="login.html" class="login-btn">Log in</a>
+        </nav>
+    </header>
+    <main class="register-container">
+
+    <section class="register-image">
+        <img src="pics/register-rome.jpeg" alt="View of Rome">
+    </section>
+
+    <section class="register-content">
+
+        <h1>Your journey starts here.</h1>
+        <p>Every adventure begins somewhere.</p>
+        <form class="register-form">
+
+    <label for="fullname">Full name</label>
+    <input type="text" id="fullname"
+           placeholder="Enter your full name" required>
+
+    <label for="email">Email address</label>
+    <input type="email" id="email"
+           placeholder="Enter your email" required>
+
+    <label for="password">Password</label>
+    <div class="password-container">
+        <input type="password" id="password"
+               placeholder="Create a password" required>
+
+        <button type="button" id="toggle-password"
+                aria-label="Show password">👁</button>
+    </div>
+
+    <label for="confirm-password">Confirm password</label>
+    <input type="password" id="confirm-password"
+           placeholder="Confirm your password" required>
+
+    <button type="submit" class="submit-btn">
+        Let the adventure begin →
+    </button>
+
+    <p class="login-text">
+        Already have an account?
+        <a href="login.html">Log in</a>
+    </p>
+
+</form>
+
+    </section>
+
+</main>
+</body>
+</html>
