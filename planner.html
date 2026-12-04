@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Wanderlist / Planner</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/planner.css">
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar">
+
+            <a href="index.html" class="logo">wanderlist.</a>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="travels.html">Travels</a></li>
+                <li><a href="recommendations.html">Recommendations</a></li>
+                <li><a href="planner.html">Planner</a></li>
+            </ul>
+
+            <a href="login.html" class="login-btn">Log in</a>
+
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="planner-intro">
+
+            <p class="subtitle">YOUR NEXT ADVENTURE</p>
+
+            <h1>Let's go somewhere.</h1>
+
+            <p>
+                The world is waiting.
+                Let's turn your travel dreams into plans.
+            </p>
+
+        </section>
+
+
+        <section class="planner-container">
+
+            <div class="planner-form">
+
+                <h2>Plan your next escape.</h2>
+
+                <p>Every great adventure starts somewhere.</p>
+
+                <form id="tripForm">
+
+                    <label for="destination">Destination</label>
+
+                    <select id="destination" required>
+                        <option value="">Choose your destination</option>
+                        <option value="Paris">Paris, France</option>
+                        <option value="Milan">Milan, Italy</option>
+                        <option value="Vienna">Vienna, Austria</option>
+                    </select>
+
+                    <label for="departure">Departure</label>
+
+                    <input type="date" id="departure" required>
+
+                    <label for="returnDate">Return</label>
+
+                    <input type="date" id="returnDate" required>
+
+                    <label for="travelStyle">Travel style</label>
+
+                    <select id="travelStyle" required>
+                        <option value="">Choose your travel style</option>
+                        <option value="culture">Culture</option>
+                        <option value="nature">Nature</option>
+                        <option value="food">Food and Cafés</option>
+                        <option value="adventure">Adventure</option>
+                        <option value="relaxation">Relaxation</option>
+                    </select>
+
+                    <button type="submit" class="create-btn">
+                        Create my itinerary
+                    </button>
+
+                </form>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Wanderlist. All rights reserved.</p>
+    </footer>
+
+    <script src="js/planner.js"></script>
+
+</body>
+</html>
