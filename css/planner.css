@@ -1,11 +1,12 @@
 
 
+
 .planner-intro {
     text-align: center;
     padding: 70px 20px 50px;
 }
 
-.planner-intro .subtitle {
+.subtitle {
     font-size: 12px;
     letter-spacing: 4px;
     color: #888;
@@ -29,28 +30,31 @@
     max-width: 1200px;
     margin: 0 auto;
     padding: 20px 30px 70px;
+    align-items: stretch;
 }
 
-.planner-form {
+.planner-form,
+.map-container {
     flex: 1;
     min-width: 0;
     border: 1px solid #ddd;
     border-radius: 20px;
     padding: 30px;
+    box-sizing: border-box;
 }
 
-.planner-form h2 {
+.planner-form h2,
+.map-container h2 {
     font-size: 25px;
     margin-bottom: 15px;
 }
 
-.planner-form p {
+.planner-form p,
+.map-container p {
     font-size: 14px;
     color: #777;
     margin-bottom: 25px;
 }
-
-
 
 #tripForm {
     display: flex;
@@ -66,18 +70,17 @@
 #tripForm input,
 #tripForm select {
     width: 100%;
-    box-sizing: border-box;
     padding: 14px;
     border: 1px solid #ddd;
     border-radius: 12px;
     background-color: white;
     font-size: 14px;
     margin-bottom: 20px;
+    box-sizing: border-box;
 }
 
-
-
 .create-btn {
+    width: 100%;
     background-color: #222;
     color: white;
     border: none;
@@ -89,4 +92,494 @@
 
 .create-btn:hover {
     background-color: #444;
+}
+
+
+#map {
+    width: 100%;
+    height: 420px;
+    border-radius: 15px;
+    margin-bottom: 15px;
+    z-index: 1;
+}
+
+
+.planner-section {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 60px 30px;
+    border-top: 1px solid #eee;
+}
+
+.planner-section h2 {
+    font-size: 34px;
+    margin-bottom: 15px;
+}
+
+.section-description {
+    color: #777;
+    font-size: 15px;
+    line-height: 1.7;
+    margin-bottom: 35px;
+}
+
+
+.season-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.season-card {
+    flex: 0 0 calc((100% - 60px) / 3);
+    min-width: 0;
+}
+
+.season-card img {
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    object-fit: cover;
+    border-radius: 16px;
+    display: block;
+    margin-bottom: 18px;
+}
+
+.season-card h3 {
+    font-size: 24px;
+    margin-bottom: 8px;
+}
+
+.season-card p {
+    font-size: 14px;
+    color: #777;
+    line-height: 1.7;
+}
+
+.season-card .season-month {
+    font-size: 15px;
+    color: #333;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+
+.route-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 35px 30px;
+}
+
+.route-card {
+    flex: 0 0 calc((100% - 60px) / 3);
+    min-width: 0;
+}
+
+.route-card img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border-radius: 16px;
+    display: block;
+}
+
+.route-card .route-country {
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: #888;
+    margin-top: 18px;
+    margin-bottom: 10px;
+}
+
+.route-card h3 {
+    font-size: 21px;
+    margin-bottom: 10px;
+}
+
+.route-card p {
+    font-size: 14px;
+    color: #777;
+    line-height: 1.7;
+}
+
+.route-card .transport {
+    font-size: 12px;
+    margin-top: 12px;
+    color: #555;
+}
+
+.route-btn {
+    background: none;
+    border: none;
+    padding: 0;
+    margin-top: 15px;
+    color: #222;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.route-btn:hover {
+    text-decoration: underline;
+}
+
+.season-card img,
+.route-card img {
+    transition: opacity 0.3s;
+}
+
+.season-card img:hover,
+.route-card img:hover {
+    opacity: 0.85;
+}
+
+
+.calendar-layout {
+    display: flex;
+    gap: 30px;
+    align-items: flex-start;
+}
+
+.calendar-container,
+.itinerary-container {
+    flex: 1;
+    min-width: 0;
+    border: 1px solid #ddd;
+    border-radius: 20px;
+    padding: 25px;
+    box-sizing: border-box;
+}
+
+.calendar-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 25px;
+}
+
+.calendar-header h3 {
+    font-size: 20px;
+}
+
+.calendar-header button {
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 50%;
+    width: 35px;
+    height: 35px;
+    cursor: pointer;
+}
+
+.calendar-header button:hover {
+    background-color: #eee;
+}
+
+.weekdays,
+#calendarDays {
+    display: grid;
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+    gap: 5px;
+    text-align: center;
+}
+
+.weekdays {
+    margin-bottom: 15px;
+}
+
+.weekdays span {
+    font-size: 12px;
+    color: #888;
+}
+
+.calendar-day {
+    border: none;
+    background: white;
+    aspect-ratio: 1 / 1;
+    border-radius: 50%;
+    font-size: 14px;
+    cursor: pointer;
+    color: #222;
+}
+
+.calendar-day:hover {
+    background-color: #eee;
+}
+
+.calendar-day.today {
+    border: 1px solid #aaa;
+}
+
+.calendar-day.travel-day {
+    background-color: #222;
+    color: white;
+}
+
+.calendar-day.selected {
+    outline: 2px solid #a08045;
+    outline-offset: -2px;
+}
+
+.calendar-day.has-activity {
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+#selectedDate {
+    margin-top: 20px;
+    font-size: 13px;
+    color: #777;
+}
+
+
+.itinerary-container h3 {
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+#tripDetails {
+    font-size: 13px;
+    color: #888;
+    margin-bottom: 20px;
+    line-height: 1.7;
+}
+
+.itinerary-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    border-bottom: 1px solid #eee;
+    padding: 15px 0;
+}
+
+.itinerary-item h4 {
+    font-size: 13px;
+    margin-bottom: 6px;
+}
+
+.itinerary-item p {
+    font-size: 14px;
+    color: #666;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+}
+
+.delete-activity {
+    background: none;
+    border: none;
+    font-size: 20px;
+    color: #999;
+    cursor: pointer;
+}
+
+#activityForm {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin: 25px 0;
+}
+
+#activityInput {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+
+.add-btn {
+    border: 1px solid #ddd;
+    background: white;
+    border-radius: 30px;
+    padding: 13px;
+    cursor: pointer;
+}
+
+.add-btn:hover {
+    background-color: #eee;
+}
+
+.clear-btn {
+    display: block;
+    margin: 15px auto;
+    background: none;
+    border: none;
+    color: #888;
+    cursor: pointer;
+}
+
+#saveMessage {
+    text-align: center;
+    color: #777;
+    font-size: 13px;
+}
+
+
+#routeModal {
+    border: none;
+    border-radius: 20px;
+    padding: 0;
+    width: 90%;
+    max-width: 550px;
+    max-height: 85vh;
+    margin: auto;
+}
+
+#routeModal::backdrop {
+    background: rgba(0, 0, 0, 0.5);
+}
+
+.modal-content {
+    padding: 35px;
+    position: relative;
+}
+
+.close-modal {
+    position: absolute;
+    top: 12px;
+    right: 18px;
+    background: none;
+    border: none;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+.modal-content h2 {
+    font-size: 27px;
+    margin-bottom: 15px;
+}
+
+#modalTransport {
+    color: #888;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.route-step {
+    border-bottom: 1px solid #eee;
+    padding: 15px 0;
+    line-height: 1.7;
+    font-size: 14px;
+    color: #555;
+}
+
+#addRoute {
+    margin-top: 25px;
+}
+
+
+.planner-banner {
+    max-width: 1140px;
+    margin: 30px auto 70px;
+    padding: 60px 25px;
+    background-color: #f5f1eb;
+    border-radius: 20px;
+    text-align: center;
+}
+
+.planner-banner h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.planner-banner p {
+    color: #777;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+.banner-btn {
+    display: inline-block;
+    text-decoration: none;
+    background-color: #222;
+    color: white;
+    border-radius: 30px;
+    padding: 15px 25px;
+}
+
+.banner-btn:hover {
+    background-color: #444;
+}
+
+
+footer {
+    text-align: center;
+    padding: 35px 20px;
+}
+
+footer h3 {
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+footer p {
+    font-size: 13px;
+    color: #888;
+    margin-bottom: 10px;
+}
+
+
+@media (max-width: 900px) {
+
+    .season-card,
+    .route-card {
+        flex-basis: calc((100% - 30px) / 2);
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    .planner-container,
+    .calendar-layout {
+        flex-direction: column;
+    }
+
+    .planner-form,
+    .map-container,
+    .calendar-container,
+    .itinerary-container {
+        width: 100%;
+    }
+
+    .planner-container {
+        padding: 20px;
+    }
+
+    .planner-intro h1 {
+        font-size: 32px;
+    }
+
+    .planner-section h2 {
+        font-size: 28px;
+    }
+
+    #map {
+        height: 350px;
+    }
+
+    .planner-banner {
+        margin: 20px 20px 50px;
+    }
+
+}
+
+@media (max-width: 500px) {
+
+    .season-card,
+    .route-card {
+        flex-basis: 100%;
+    }
+
+    .planner-section {
+        padding: 40px 20px;
+    }
+
+    .planner-form,
+    .map-container,
+    .calendar-container,
+    .itinerary-container {
+        padding: 18px;
+    }
+
 }
