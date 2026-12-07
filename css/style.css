@@ -125,3 +125,6 @@ footer a {
         font-size: 14px;
     }
 }
+.nav-links a.active {
+    font-weight: 700;
+}
