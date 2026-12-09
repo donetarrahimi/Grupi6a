@@ -1,0 +1,492 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Wanderlist / Planner</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/planner.css">
+
+    <link rel="stylesheet"
+          href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar">
+
+            <a href="index.html" class="logo">wanderlist.</a>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="travels.html">Travels</a></li>
+                <li><a href="recommendations.html">Recommendations</a></li>
+               <li><a href="planner.html" class="active">Planner</a></li>
+            </ul>
+
+            <a href="login.html" class="login-btn">Log in</a>
+
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Introduction -->
+
+        <section class="planner-intro">
+
+            <p class="subtitle">YOUR NEXT ADVENTURE</p>
+
+            <h1>Let's go somewhere.</h1>
+
+            <p>
+                The world is waiting.
+                Let's turn your travel dreams into plans.
+            </p>
+
+        </section>
+
+
+        <!-- Planning form and map -->
+
+        <section class="planner-container">
+
+            <div class="planner-form">
+
+                <h2>Plan your next escape.</h2>
+
+                <p>Every great adventure starts somewhere.</p>
+
+                <form id="tripForm">
+
+                    <label for="destination">Destination</label>
+
+                    <select id="destination" required>
+                        <option value="">Choose your destination</option>
+                        <option value="Paris">Paris, France</option>
+                        <option value="Milan">Milan, Italy</option>
+                        <option value="Vienna">Vienna, Austria</option>
+                        <option value="Nice">Nice, France</option>
+                        <option value="Venice">Venice, Italy</option>
+                        <option value="Salzburg">Salzburg, Austria</option>
+                        <option value="Amsterdam">Amsterdam, Netherlands</option>
+                        <option value="Brussels">Brussels, Belgium</option>
+                        <option value="Lucerne">Lucerne, Switzerland</option>
+                    </select>
+
+                    <label for="departure">Departure</label>
+
+                    <input type="date" id="departure" required>
+
+                    <label for="returnDate">Return</label>
+
+                    <input type="date" id="returnDate" required>
+
+                    <label for="travelStyle">Travel style</label>
+
+                    <select id="travelStyle" required>
+                        <option value="">Choose your travel style</option>
+                        <option value="culture">Culture</option>
+                        <option value="nature">Nature</option>
+                        <option value="food">Food and Cafés</option>
+                        <option value="adventure">Adventure</option>
+                        <option value="relaxation">Relaxation</option>
+                    </select>
+
+                    <button type="submit" class="create-btn">
+                        Create my itinerary
+                    </button>
+
+                </form>
+
+            </div>
+
+            <div class="map-container">
+
+                <h2>Explore nearby destinations.</h2>
+
+                <div id="map"></div>
+
+                <p>Discover more places in one journey.</p>
+
+            </div>
+
+        </section>
+
+
+        <!-- Best time to visit -->
+
+        <section class="planner-section">
+
+            <p class="subtitle">TRAVEL SMARTER</p>
+
+            <h2>When is the best time to go?</h2>
+
+            <p class="section-description">
+                Find the perfect season for your favourite destinations.
+            </p>
+
+            <div class="season-grid">
+
+                <article class="season-card">
+
+                    <img src="../pics/franceapril.jpeg" alt="France in spring">
+
+                    <h3>France</h3>
+
+                    <p class="season-month">April – June</p>
+
+                    <p>Spring blossoms, outdoor cafés and pleasant weather.</p>
+
+                </article>
+
+                <article class="season-card">
+
+                    <img src="../pics/italy2.jpeg" alt="Italy">
+
+                    <h3>Italy</h3>
+
+                    <p class="season-month">May – June</p>
+
+                    <p>Sunny afternoons and Mediterranean escapes.</p>
+
+                </article>
+
+                <article class="season-card">
+
+                    <img src="../pics/austriachristmas.jpeg" alt="Austria at Christmas">
+
+                    <h3>Austria</h3>
+
+                    <p class="season-month">November – December</p>
+
+                    <p>Christmas markets and magical winter evenings.</p>
+
+                </article>
+
+                <article class="season-card">
+
+                    <img src="../pics/netherlands.jpeg" alt="Netherlands">
+
+                    <h3>Netherlands</h3>
+
+                    <p class="season-month">April – May</p>
+
+                    <p>Tulip season and beautiful canal walks.</p>
+
+                </article>
+
+                <article class="season-card">
+
+                    <img src="../pics/belgium.jpeg" alt="Belgium">
+
+                    <h3>Belgium</h3>
+
+                    <p class="season-month">September – October</p>
+
+                    <p>Autumn colours and cosy little cafés.</p>
+
+                </article>
+
+                <article class="season-card">
+
+                    <img src="../pics/Oeschinensee.jpeg" alt="Oeschinensee in Switzerland">
+
+                    <h3>Switzerland</h3>
+
+                    <p class="season-month">June – September</p>
+
+                    <p>Mountain adventures and beautiful hiking trails.</p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- Day trips -->
+
+        <section class="planner-section">
+
+            <p class="subtitle">LITTLE JOURNEYS, BIG MEMORIES</p>
+
+            <h2>One day, more destinations.</h2>
+
+            <p class="section-description">
+                Why explore just one city when another adventure
+                is right around the corner?
+            </p>
+
+            <div class="route-grid">
+
+                <article class="route-card">
+
+                    <img src="../pics/milancomobellagio.jpeg" alt="Lake Como">
+
+                    <p class="route-country">ITALY</p>
+
+                    <h3>Milan → Como → Bellagio</h3>
+
+                    <p>Lakeside cafés and romantic Italian villages.</p>
+
+                    <p class="transport">Train + ferry</p>
+
+                    <button class="route-btn" data-route="como">
+                        Explore route →
+                    </button>
+
+                </article>
+
+                <article class="route-card">
+
+                    <img src="../pics/viennabratislava.jpeg" alt="Vienna and Bratislava">
+
+                    <p class="route-country">AUSTRIA &amp; SLOVAKIA</p>
+
+                    <h3>Vienna → Bratislava</h3>
+
+                    <p>Two European capitals in one day.</p>
+
+                    <p class="transport">Train</p>
+
+                    <button class="route-btn" data-route="bratislava">
+                        Explore route →
+                    </button>
+
+                </article>
+
+                <article class="route-card">
+
+                    <img src="../pics/nice.jpeg" alt="French Riviera">
+
+                    <p class="route-country">FRANCE &amp; MONACO</p>
+
+                    <h3>Nice → Èze → Monaco</h3>
+
+                    <p>Coastal villages and Mediterranean views.</p>
+
+                    <p class="transport">Bus + train</p>
+
+                    <button class="route-btn" data-route="monaco">
+                        Explore route →
+                    </button>
+
+                </article>
+
+                <article class="route-card">
+
+                    <img src="../pics/brussels.jpeg" alt="Belgium">
+
+                    <p class="route-country">BELGIUM</p>
+
+                    <h3>Brussels → Ghent → Bruges</h3>
+
+                    <p>Fairytale streets and Belgian chocolate.</p>
+
+                    <p class="transport">Train</p>
+
+                    <button class="route-btn" data-route="bruges">
+                        Explore route →
+                    </button>
+
+                </article>
+
+                <article class="route-card">
+
+                    <img src="../pics/venice.jpeg" alt="Venice">
+
+                    <p class="route-country">ITALY</p>
+
+                    <h3>Venice → Murano → Burano</h3>
+
+                    <p>Colourful islands and romantic canals.</p>
+
+                    <p class="transport">Water bus</p>
+
+                    <button class="route-btn" data-route="burano">
+                        Explore route →
+                    </button>
+
+                </article>
+
+                <article class="route-card">
+
+                    <img src="../pics/salzburg.jpeg" alt="Salzburg">
+
+                    <p class="route-country">AUSTRIA</p>
+
+                    <h3>Salzburg → Bad Ischl → Hallstatt</h3>
+
+                    <p>Alpine villages and breathtaking landscapes.</p>
+
+                    <p class="transport">Public transport</p>
+
+                    <button class="route-btn" data-route="hallstatt">
+                        Explore route →
+                    </button>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- Calendar and itinerary -->
+
+        <section class="planner-section" id="calendarSection">
+
+            <p class="subtitle">MAKE IT YOUR OWN</p>
+
+            <h2>My travel calendar.</h2>
+
+            <p class="section-description">
+                Keep all your adventures in one place.
+            </p>
+
+            <div class="calendar-layout">
+
+                <div class="calendar-container">
+
+                    <div class="calendar-header">
+
+                        <button id="prevMonth" aria-label="Previous month">
+                            &#10094;
+                        </button>
+
+                        <h3 id="monthYear"></h3>
+
+                        <button id="nextMonth" aria-label="Next month">
+                            &#10095;
+                        </button>
+
+                    </div>
+
+                    <div class="weekdays">
+
+                        <span>Mon</span>
+                        <span>Tue</span>
+                        <span>Wed</span>
+                        <span>Thu</span>
+                        <span>Fri</span>
+                        <span>Sat</span>
+                        <span>Sun</span>
+
+                    </div>
+
+                    <div id="calendarDays"></div>
+
+                    <p id="selectedDate">
+                        Select a date to add an activity.
+                    </p>
+
+                </div>
+
+                <div class="itinerary-container">
+
+                    <h3>My itinerary</h3>
+
+                    <p id="tripDetails">Your next adventure awaits.</p>
+
+                    <div id="itineraryList"></div>
+
+                    <form id="activityForm">
+
+                        <input type="text"
+                               id="activityInput"
+                               placeholder="Add an activity..."
+                               aria-label="Activity"
+                               required>
+
+                        <button type="submit" class="add-btn">
+                            + Add activity
+                        </button>
+
+                    </form>
+
+                    <button id="saveTrip" class="create-btn">
+                        Save my trip
+                    </button>
+
+                    <button id="clearTrip" class="clear-btn">
+                        Clear itinerary
+                    </button>
+
+                    <p id="saveMessage" aria-live="polite"></p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Recommendations -->
+
+        <section class="planner-banner">
+
+    <h2>Ready for your next adventure?</h2>
+
+    <p>
+        Log in to create your own travel plans
+        and keep all your adventures in one place.
+    </p>
+
+    <a href="login.html" class="banner-btn">
+        Log in to continue →
+    </a>
+
+</section>
+
+    </main>
+
+
+    <!-- Route pop-up -->
+
+    <dialog id="routeModal">
+
+        <div class="modal-content">
+
+            <button id="closeModal" class="close-modal" aria-label="Close">
+                &times;
+            </button>
+
+            <p class="subtitle">YOUR NEXT LITTLE ADVENTURE</p>
+
+            <h2 id="modalTitle"></h2>
+
+            <p id="modalTransport"></p>
+
+            <div id="modalDetails"></div>
+
+            <button id="addRoute" class="create-btn">
+                Add to my itinerary
+            </button>
+
+        </div>
+
+    </dialog>
+
+
+    <footer>
+
+        <h3>wanderlist.</h3>
+
+        <p>For the places we go and the memories we keep.</p>
+
+        <p>&copy; 2026 Wanderlist. All rights reserved.</p>
+
+    </footer>
+
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+    <script src="../js/planner.js"></script>
+
+</body>
+</html>
