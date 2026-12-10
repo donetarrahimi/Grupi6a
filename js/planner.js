@@ -1,4 +1,3 @@
-// INTERACTIVE MAP
 
 let map;
 
@@ -47,7 +46,6 @@ if (typeof L !== "undefined") {
 }
 
 
-// FORM ELEMENTS
 
 const tripForm = document.getElementById("tripForm");
 
@@ -313,7 +311,6 @@ tripForm.addEventListener("submit", function(event) {
 });
 
 
-// Display calendar
 
 function renderCalendar() {
 
