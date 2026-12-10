@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | Wanderlist</title>
+    <link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/login.css">
+</head>
+<body>
+    <header>
+    <nav class="navbar">
+        <a href="index.html" class="logo">wanderlist.</a>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="travels.html">Travels</a></li>
+            <li><a href="recommendations.html">Recommendations</a></li>
+            <li><a href="planner.html">Planner</a></li>
+        </ul>
+
+        <a href="login.html" class="login-btn">Log in</a>
+    </nav>
+</header>
+<main class="login-container">
+
+    <div class="login-image">
+        <img src="../pics/login-paris.jpeg" alt="Paris balcony view">
+    </div>
+
+    <section class="login-content">
+        <h1>Your next escape awaits.</h1>
+        <p>The world is waiting for you.</p>
+        <form class="login-form">
+
+    <label for="email">Email address</label>
+    <input type="email" id="email"
+           placeholder="Enter your email" required>
+
+    <label for="password">Password</label>
+
+    <div class="password-container">
+        <input type="password" id="password"
+               placeholder="Enter your password" required>
+
+        <button type="button" id="toggle-password"
+                aria-label="Show password">👁</button>
+    </div>
+
+    <label class="remember-me">
+        <input type="checkbox"> Remember me
+    </label>
+
+    <button type="submit" class="submit-btn">
+        Let's get lost →
+    </button>
+
+    <p class="signup-text">
+        Don't have an account?
+        <a href="register.html">Sign up</a>
+    </p>
+
+</form>
+    </section>
+</main>
+<script src="../js/login.js"></script>
+<footer>
+    <p>© 2026 Wanderlist. All rights reserved.</p>
+    <a href="register.html">Create an account</a>
+</footer>
+</body>
+</html>

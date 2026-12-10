@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wanderlist/ Recommendations</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/recommendations.css">
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar">
+
+            <a href="index.html" class="logo">wanderlist.</a>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="travels.html">Travels</a></li>
+               <li><a href="recommendations.html" class="active">Recommendations</a></li>
+                <li><a href="planner.html">Planner</a></li>
+            </ul>
+
+            <a href="login.html" class="login-btn">Log in</a>
+
+        </nav>
+    </header>
+
+    <main>
+
+
+        <section class="recommendations-intro">
+
+            <p class="subtitle">THE WANDERLIST</p>
+
+            <h1>Things worth experiencing.</h1>
+
+            <p class="intro-description">
+                Be a traveler and not a tourist following these steps.
+            </p>
+
+        </section>
+
+        
+
+        <section class="recommendations-filters">
+
+            <div class="search-container">
+
+                <input type="search"
+                       id="searchInput"
+                       placeholder="What's your favourite experience?"
+                       aria-label="Search">
+
+                <select id="countryFilter" aria-label="Filter by country">
+                    <option value="all">All countries</option>
+                    <option value="austria">Austria</option>
+                    <option value="france">France</option>
+                    <option value="italy">Italy</option>
+                </select>
+
+            </div>
+
+            <div class="category-filters">
+
+                <button class="filter-btn active" data-category="all">
+                    All
+                </button>
+
+                <button class="filter-btn" data-category="culture">
+                    Culture
+                </button>
+
+                <button class="filter-btn" data-category="creative">
+                    Creative
+                </button>
+
+                <button class="filter-btn" data-category="nature">
+                    Nature
+                </button>
+
+                <button class="filter-btn" data-category="food">
+                    Food and Cafés
+                </button>
+
+                <button class="filter-btn" data-category="activities">
+                    Activities
+                </button>
+
+                <button class="filter-btn" data-category="museums">
+                    Museums
+                </button>
+
+            </div>
+
+        </section>
+
+    </main>
+
+<section class="recommendations-grid">
+
+
+    <article class="experience-card"
+             data-country="austria"
+             data-category="culture">
+
+        <img src="../pics/opera.jpeg" alt="Vienna State Opera">
+
+        <div class="card-content">
+            <p class="location">VIENNA, AUSTRIA · OPERA</p>
+            <h2>Vienna State Opera</h2>
+            <p class="rating">★ 4.8 / 5</p>
+            <p>Beautiful architecture and unforgettable performances, although the tickets can be expensive.</p>
+            <button class="review-btn">Read my detailed review →</button>
+        </div>
+
+    </article>
+
+
+    <article class="experience-card"
+             data-country="france"
+             data-category="creative">
+
+        <img src="../pics/potteryparis.jpeg" alt="Atelier Geneviève">
+
+        <div class="card-content">
+            <p class="location">PARIS, FRANCE · CREATIVE</p>
+            <h2>Atelier Geneviève</h2>
+            <p class="rating">★ 4.6 / 5</p>
+            <p>A relaxing afternoon painting ceramics and creating your own little souvenir.</p>
+            <button class="review-btn">Read my detailed review →</button>
+        </div>
+
+    </article>
+
+
+    <article class="experience-card"
+             data-country="italy"
+             data-category="nature">
+
+        <img src="../pics/dolomites.jpeg" alt="Tre Cime di Lavaredo">
+
+        <div class="card-content">
+            <p class="location">DOLOMITES, ITALY · HIKING</p>
+            <h2>Tre Cime di Lavaredo</h2>
+            <p class="rating">★ 4.9 / 5</p>
+            <p>Breathtaking mountain views and beautiful hiking trails. Definitely bring comfortable shoes.</p>
+            <button class="review-btn">Read my detailed review →</button>
+        </div>
+
+    </article>
+
+
+    <article class="experience-card"
+             data-country="italy"
+             data-category="food">
+
+        <img src="../pics/roscioli.jpeg" alt="Roscioli Salumeria">
+
+        <div class="card-content">
+            <p class="location">ROME, ITALY · FOOD</p>
+            <h2>Roscioli Salumeria</h2>
+            <p class="rating">★ 4.4 / 5</p>
+            <p>Delicious traditional Roman pasta and a lovely atmosphere, but slightly overpriced.</p>
+            <button class="review-btn">Read my detailed review →</button>
+        </div>
+
+    </article>
+
+
+    <article class="experience-card"
+             data-country="france"
+             data-category="culture">
+
+        <img src="../pics/garnier.jpeg" alt="Palais Garnier">
+
+        <div class="card-content">
+            <p class="location">PARIS, FRANCE · OPERA</p>
+            <h2>Palais Garnier</h2>
+            <p class="rating">★ 4.8 / 5</p>
+            <p>Dreamy interiors and incredible architecture. One of the most beautiful buildings in Paris.</p>
+            <button class="review-btn">Read my detailed review →</button>
+        </div>
+
+    </article>
+
+
+    <article class="experience-card"
+             data-country="austria"
+             data-category="activities">
+
+        <img src="../pics/zooschoenbrunn.jpeg" alt="Schönbrunn Zoo">
+
+        <div class="card-content">
+            <p class="location">VIENNA, AUSTRIA · ZOO</p>
+            <h2>Schönbrunn Zoo</h2>
+            <p class="rating">★ 4.3 / 5</p>
+            <p>A lovely way to spend the afternoon, but allow several hours to explore everything.</p>
+            <button class="review-btn">Read my detailed review →</button>
+        </div>
+
+    </article>
+
+
+    <article class="experience-card"
+             data-country="france"
+             data-category="museums">
+
+        <img src="../pics/museum.jpeg" alt="Musée d'Orsay">
+
+        <div class="card-content">
+            <p class="location">PARIS, FRANCE · MUSEUM</p>
+            <h2>Musée d'Orsay</h2>
+            <p class="rating">★ 4.7 / 5</p>
+            <p>Beautiful artwork inside a former railway station. A must for anyone who appreciates art.</p>
+            <button class="review-btn">Read my detailed review →</button>
+        </div>
+
+    </article>
+
+
+    <article class="experience-card"
+             data-country="austria"
+             data-category="food">
+
+        <img src="../pics/cafe.jpeg" alt="Café Gloriette">
+
+        <div class="card-content">
+            <p class="location">VIENNA, AUSTRIA · CAFÉ</p>
+            <h2>Café Gloriette</h2>
+            <p class="rating">★ 4.2 / 5</p>
+            <p>Lovely coffee and pastries with a beautiful view over Vienna. A little expensive.</p>
+            <button class="review-btn">Read my detailed review →</button>
+        </div>
+
+    </article>
+
+
+    <article class="experience-card"
+             data-country="italy"
+             data-category="culture">
+
+        <img src="../pics/theater.jpeg" alt="Teatro alla Scala">
+
+        <div class="card-content">
+            <p class="location">MILAN, ITALY · THEATRE</p>
+            <h2>Teatro alla Scala</h2>
+            <p class="rating">★ 4.7 / 5</p>
+            <p>An elegant theatre with a remarkable history. Booking tickets in advance is recommended.</p>
+            <button class="review-btn">Read my detailed review →</button>
+        </div>
+
+    </article>
+
+
+    <article class="experience-card"
+             data-country="france"
+             data-category="food">
+
+        <img src="../pics/angelina.jpeg" alt="Angelina Paris">
+
+        <div class="card-content">
+            <p class="location">PARIS, FRANCE · CAFÉ</p>
+            <h2>Angelina Paris</h2>
+            <p class="rating">★ 3.9 / 5</p>
+            <p>Famous hot chocolate and beautiful interiors, but the long queues can be disappointing.</p>
+            <button class="review-btn">Read my detailed review →</button>
+        </div>
+
+    </article>
+
+
+    <article class="experience-card"
+             data-country="italy"
+             data-category="nature">
+
+        <img src="../pics/como.jpeg" alt="Villa del Balbianello">
+
+        <div class="card-content">
+            <p class="location">LAKE COMO, ITALY · GARDENS</p>
+            <h2>Villa del Balbianello</h2>
+            <p class="rating">★ 4.8 / 5</p>
+            <p>Romantic gardens and stunning lake views. The perfect escape from busy city streets.</p>
+            <button class="review-btn">Read my detailed review →</button>
+        </div>
+
+    </article>
+
+
+    <article class="experience-card"
+             data-country="austria"
+             data-category="creative">
+
+        <img src="../pics/augarten.jpeg" alt="Augarten Porcelain">
+
+        <div class="card-content">
+            <p class="location">VIENNA, AUSTRIA · PORCELAIN</p>
+            <h2>Augarten Porcelain</h2>
+            <p class="rating">★ 4.1 / 5</p>
+            <p>An interesting look into traditional porcelain craftsmanship and handmade designs.</p>
+            <button class="review-btn">Read my detailed review →</button>
+        </div>
+
+    </article>
+
+</section>
+
+    <footer>
+        <p>&copy; 2026 Wanderlist. All rights reserved.</p>
+    </footer>
+
+    <script src="../js/recommendations.js"></script>
+
+</body>
+</html>
