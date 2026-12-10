@@ -76,8 +76,6 @@ let currentMonth = new Date().getMonth();
 let currentYear = new Date().getFullYear();
 
 
-// DATE HELPER
-
 function formatDate(date) {
 
     const year = date.getFullYear();
@@ -95,7 +93,6 @@ departure.min = formatDate(new Date());
 returnDate.min = departure.min;
 
 
-// DATE VALIDATION
 
 departure.addEventListener("change", function() {
 
@@ -110,7 +107,6 @@ departure.addEventListener("change", function() {
 });
 
 
-// DESTINATION MAP SELECTION
 
 const cityCoordinates = {
 
@@ -139,7 +135,6 @@ destination.addEventListener("change", function() {
 });
 
 
-// SUGGESTED ACTIVITIES
 
 const suggestions = {
 
@@ -218,7 +213,6 @@ const suggestions = {
 };
 
 
-// CREATE ITINERARY
 
 tripForm.addEventListener("submit", function(event) {
 
@@ -319,7 +313,7 @@ tripForm.addEventListener("submit", function(event) {
 });
 
 
-// INTERACTIVE CALENDAR
+// Display calendar
 
 function renderCalendar() {
 
@@ -409,7 +403,6 @@ function renderCalendar() {
 }
 
 
-// PREVIOUS MONTH
 
 document.getElementById("prevMonth")
     .addEventListener("click", function() {
@@ -429,7 +422,6 @@ document.getElementById("prevMonth")
     });
 
 
-// NEXT MONTH
 
 document.getElementById("nextMonth")
     .addEventListener("click", function() {
@@ -449,7 +441,6 @@ document.getElementById("nextMonth")
     });
 
 
-// DISPLAY ITINERARY
 
 function renderItinerary() {
 
@@ -523,7 +514,6 @@ function renderItinerary() {
 }
 
 
-// ADD CUSTOM ACTIVITY
 
 document.getElementById("activityForm")
     .addEventListener("submit", function(event) {
@@ -563,7 +553,6 @@ document.getElementById("activityForm")
     });
 
 
-// DAY TRIP ROUTES
 
 const routes = {
 
@@ -660,7 +649,6 @@ const routes = {
 };
 
 
-// OPEN ROUTE MODAL
 
 const routeModal = document.getElementById("routeModal");
 
@@ -702,7 +690,6 @@ document.querySelectorAll(".route-btn")
     });
 
 
-// CLOSE MODAL
 
 document.getElementById("closeModal")
     .addEventListener("click", function() {
@@ -712,7 +699,6 @@ document.getElementById("closeModal")
     });
 
 
-// ADD ROUTE TO ITINERARY
 
 document.getElementById("addRoute")
     .addEventListener("click", function() {
@@ -756,7 +742,6 @@ document.getElementById("addRoute")
     });
 
 
-// SAVE TRIP
 
 document.getElementById("saveTrip")
     .addEventListener("click", function() {
@@ -790,7 +775,6 @@ document.getElementById("saveTrip")
     });
 
 
-// LOAD SAVED TRIP
 
 function loadTrip() {
 
@@ -841,7 +825,6 @@ function loadTrip() {
 }
 
 
-// CLEAR TRIP
 
 document.getElementById("clearTrip")
     .addEventListener("click", function() {
@@ -880,8 +863,6 @@ document.getElementById("clearTrip")
 
     });
 
-
-// INITIALISE PAGE
 
 loadTrip();
 
