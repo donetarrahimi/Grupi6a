@@ -206,4 +206,77 @@ html {
     color: #000;
     font-weight: 600;
 }
+.travel-slider {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 20px;
+    text-align: center;
+}
 
+.travel-slider > h2 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.travel-slider > p {
+    color: #777;
+    font-style: italic;
+    margin-bottom: 30px;
+}
+
+.slider {
+    position: relative;
+    overflow: hidden;
+    border-radius: 20px;
+}
+
+.slider img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    display: block;
+}
+
+.slider-text {
+    position: absolute;
+    bottom: 30px;
+    left: 70px;
+    color: white;
+    text-shadow: 0 2px 8px #333;
+}
+
+.slider-text h2 {
+    font-size: 36px;
+}
+
+.prev, .next {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: white;
+    color: #303030;
+    border: none;
+    border-radius: 50%;
+    width: 45px;
+    height: 45px;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.prev {
+    left: 15px;
+}
+
+.next {
+    right: 15px;
+}
+
+@media (max-width: 768px) {
+    .slider img {
+        height: 250px;
+    }
+
+    .slider-text h2 {
+        font-size: 24px;
+    }
+}
